@@ -22,14 +22,11 @@ layout: quote
 
 # Game rules
 
-<v-clicks>
-
 - Rock beats Scissors
 - Scissors beats Paper
 - Paper beats Rock
 - Same choice = Draw
 
-</v-clicks>
 
 
 ---
@@ -115,7 +112,7 @@ game_images = [rock, paper, scissors]
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.75
 ---
 
 # Solution
@@ -436,7 +433,7 @@ In this version, the user **always loses**.
 
 ---
 layout: quote
-zoom: 0.75
+zoom: 0.8
 ---
 
 # Rigged solution

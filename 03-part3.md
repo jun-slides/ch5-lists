@@ -8,6 +8,7 @@ drawings:
   persist: false
 ---
 
+# Part 3
 
 ---
 src: ./pages/8-index-and-count.md
