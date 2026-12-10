@@ -1,11 +1,13 @@
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Lists
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Lists are everywhere
@@ -33,6 +35,7 @@ Once you learn lists, you'll start seeing them everywhere.
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # What is a list?
@@ -42,6 +45,7 @@ A **list** is a data structure for storing multiple related items together.
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # The problem without lists
@@ -56,6 +60,7 @@ state3 = "New Jersey"
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # The solution: lists
@@ -77,6 +82,7 @@ states = ["Delaware", "Pennsylvania", "New Jersey", "Georgia"]
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # Why lists matter
@@ -86,6 +92,7 @@ layout: quote
 1. **Grouping**: keep related data together
 2. **Order**: items maintain their position
 3. **Efficiency**: one variable instead of many
+4. **Iteration**: performing the same action on each of the items
 
 </v-clicks>
 
@@ -94,6 +101,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # More list examples
@@ -119,18 +127,39 @@ print(numbers)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Nested lists
 
 Lists can contain other lists:
 
-```python
+````md magic-move {lines:true}
+```python {*|4}
 fruits = ["Strawberries", "Apples", "Grapes"]
 vegetables = ["Spinach", "Kale", "Celery"]
 
 food = [fruits, vegetables]  # List of lists!
 ```
+
+
+```python {4}
+fruits = ["Strawberries", "Apples", "Grapes"]
+vegetables = ["Spinach", "Kale", "Celery"]
+
+food = [["Strawberries", "Apples", "Grapes"], ["Strawberries", "Apples", "Grapes"]] 
+```
+
+```python {4-7|*}
+fruits = ["Strawberries", "Apples", "Grapes"]
+vegetables = ["Spinach", "Kale", "Celery"]
+
+food = [
+    ["Strawberries", "Apples", "Grapes"], 
+    ["Strawberries", "Apples", "Grapes"]
+] 
+```
+````
 
 
 ---
@@ -139,7 +168,9 @@ layout: quote
 
 # Length of a list
 
-`len` is a versatile function: it behaves differently depending on the value you pass in. For a string it counts characters, for a list it counts the **items**.
+`len()` is a versatile function: it behaves differently depending on the *type* of value you pass in. 
+<br>
+For a string it counts characters, for a list it counts the **items**.
 
 ````md magic-move {lines:true}
 ```python {*|1|3}
@@ -157,13 +188,13 @@ print(4)
 ```python {3}
 names = ["Alice", "Bob", "Charlie", "Diana"]
 
-print(4)   # 4
+print(4)           # Output: 4
 ```
 
 ```python {*}
 names = ["Alice", "Bob", "Charlie", "Diana"]
 
-print(len(names))
+print(len(names))  # Output: 4
 ```
 
 ````

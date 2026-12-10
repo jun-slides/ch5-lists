@@ -4,16 +4,17 @@ layout: quote
 
 # Exercises: Indexing
 
-Work through these in the shared editor. Solutions appear on click.
+Work through these exercises. Solutions appear on click.
 
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.3
 ---
 
 # 1. Basic indexing
 
+````md magic-move {lines:true}
 ```python
 animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
 
@@ -23,54 +24,87 @@ animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
 # Print the last animal using a negative index
 ```
 
-<v-click>
+```python
+animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
+#            0      1         2         3        4          5          6
 
-**Solution**
+# Print the first animal
+# Print the third animal
+# Print the last animal using a positive index
+# Print the last animal using a negative index
+```
+
+
 
 ```python
 animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
+#            0      1         2         3        4          5          6
 
+# Print the first animal
 print(animals[0])    # cat
-print(animals[2])    # elephant
-print(animals[6])    # iguana
-print(animals[-1])   # iguana
-```
 
-</v-click>
+# Print the third animal
+print(animals[2])    # elephant
+
+# Print the last animal using a positive index
+print(animals[6])    # iguana
+
+# Print the last animal using a negative index
+print(animals[-1])   # iguana
+
+```
+````
 
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.3
 ---
 
 # 2. Negative indexing
 
+````md magic-move {lines:true}
 ```python
 animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
 
-# Print the second-to-last item in the list
-# Print the third-to-last item in the list
+# Print the second-last item (hamster) 
+# Print the third-last item  (giraffe)
 ```
-
-<v-click>
-
-**Solution**
 
 ```python
-print(animals[-2])   # hamster
-print(animals[-3])   # giraffe
+animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
+#           -7     -6        -5        -4       -3         -2         -1
+
+# Print the second-last item (hamster) 
+# Print the third-last item  (giraffe)
 ```
 
-</v-click>
+```python
+animals = ["cat", "dog", "elephant", "fish", "giraffe", "hamster", "iguana"]
+#           -7     -6        -5        -4       -3         -2         -1
 
+# Print the second-last item (hamster) 
+print(animals[-2])   # hamster
+
+# Print the third-last item  (giraffe)
+print(animals[-3])   # giraffe
+```
+````
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.3
 ---
 
 # 3. Find the middle item
+
+````md magic-move {lines:true}
+```python
+names = ["alice", "bob", "charlie", "david", "eric"]
+
+# Print the middle name
+```
+
 
 ```python
 names = ["alice", "bob", "charlie", "david", "eric"]
@@ -79,27 +113,25 @@ names = ["alice", "bob", "charlie", "david", "eric"]
 # Hint: use len() and // (integer division)
 ```
 
-<v-click>
-
-**Solution**
 
 ```python
 names = ["alice", "bob", "charlie", "david", "eric"]
 
+# Print the middle name
 middle = len(names) // 2
 print(names[middle])   # charlie
 ```
-
-</v-click>
+````
 
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.3
 ---
 
 # 4. Swap first and last
 
+````md magic-move {lines:true}
 ```python
 colors = ["red", "green", "blue", "yellow"]
 
@@ -108,9 +140,7 @@ colors = ["red", "green", "blue", "yellow"]
 # Expected: ["yellow", "green", "blue", "red"]
 ```
 
-<v-click>
 
-**Solution**
 
 ```python
 colors = ["red", "green", "blue", "yellow"]
@@ -120,18 +150,15 @@ colors[0] = colors[-1]
 colors[-1] = first
 print(colors)  # ["yellow", "green", "blue", "red"]
 ```
-
-</v-click>
+````
 
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # More exercises
-
-Try these short programs to get some firsthand experience with Python's lists.
 
 <v-clicks>
 

@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Exercise: Heads or Tails
@@ -17,6 +18,7 @@ A virtual coin toss that randomly displays "Heads" or "Tails".
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -42,6 +44,7 @@ e.g. `1` means Heads, `0` means Tails
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -58,11 +61,12 @@ import random
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
 
-```python {*|3|4-7}
+```python 
 import random
 
 random_side = random.randint(0, 1)
@@ -75,6 +79,7 @@ else:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: heads

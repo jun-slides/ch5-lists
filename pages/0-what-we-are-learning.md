@@ -1,6 +1,6 @@
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.1
 ---
 
 # What we are learning

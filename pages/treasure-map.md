@@ -4,7 +4,26 @@ layout: quote
 
 # Exercise: Treasure Map
 
+
 Mark a spot on a 3x3 grid using letter-number coordinates.
+
+
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/e3bd238cbf95?outputOnly=true&runOption=run&start=result"
+    class="w-full h-100 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
+
+
+---
+layout: quote
+---
+
+# Exercise: Treasure Map (Simpler Version)
+Simpler print and no error handling
+
 
 <div v-click>
   <iframe
@@ -21,25 +40,27 @@ layout: quote
 
 # Instructions
 
+
 <v-click>
 
-This is a difficult challenge. 💪
+In the starting code you will find a variable called `map`. It contains a **nested list**. 
+
+```python
+map = [
+    ["O", "O", "O"],
+    ["O", "O", "O"],
+    ["O", "O", "O"]
+]
+
+```
+
 
 </v-click>
 
 <v-click>
 
-You are going to write a program that will mark a spot on a map with an `X`.
+When `map` is printed, this is what it looks like:
 
-</v-click>
-
-<v-click>
-
-In the starting code you will find a variable called `map`. It contains a **nested list**. When `map` is printed, this is what it looks like:
-
-</v-click>
-
-<v-click>
 
 ```text
 ['O', 'O', 'O']
@@ -91,7 +112,6 @@ B3
 Output:
 
 ```text
-Hiding your treasure! X marks the spot.
 ['O', 'O', 'O']
 ['O', 'O', 'O']
 ['O', 'X', 'O']
@@ -113,7 +133,6 @@ B1
 Output:
 
 ```text
-Hiding your treasure! X marks the spot.
 ['O', 'X', 'O']
 ['O', 'O', 'O']
 ['O', 'O', 'O']
@@ -122,20 +141,20 @@ Hiding your treasure! X marks the spot.
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Starting code
 
-```python
+```python {1-5|7-8|11-12|13-14|15|16|*} {lines:true}
 map = [
     ["O", "O", "O"],
     ["O", "O", "O"],
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
-position = input() # Where do you want to put the treasure?
+# Where do you want to put the X?
+position = input("Choose a location: ") 
 
 # Your code below
 # 1. Get the letter from position (first character)
@@ -149,7 +168,6 @@ position = input() # Where do you want to put the treasure?
 
 ---
 layout: quote
-zoom: 0.85
 ---
 
 # Solution
@@ -170,61 +188,97 @@ map = [
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
 position = input("Choose a location: ")
 ```
 
-```python {10-11}
+```python {9}
 map = [
     ["O", "O", "O"],
     ["O", "O", "O"],
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
 position = input("Choose a location: ")
 
-# Your code below
-letter = position[0].lower()
+letter = position[0].upper()
 ```
 
-```python {13-18}
+```python {11-16}
 map = [
     ["O", "O", "O"],
     ["O", "O", "O"],
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
 position = input("Choose a location: ")
 
-# Your code below
-letter = position[0].lower()
+letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
 ```
 
-```python {20-21}
+```python {18}
 map = [
     ["O", "O", "O"],
     ["O", "O", "O"],
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
 position = input("Choose a location: ")
 
-# Your code below
-letter = position[0].lower()
+letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
+    letter_index = 1
+else:
+    letter_index = 2
+
+number_index = int(position[1])
+```
+
+```python {18}
+map = [
+    ["O", "O", "O"],
+    ["O", "O", "O"],
+    ["O", "O", "O"]
+]
+
+position = input("Choose a location: ")
+
+letter = position[0].upper()
+
+if letter == 'A':
+    letter_index = 0
+elif letter == 'B':
+    letter_index = 1
+else:
+    letter_index = 2
+
+number_index = int(position[1]) - 1
+```
+
+
+```python {19}
+map = [
+    ["O", "O", "O"],
+    ["O", "O", "O"],
+    ["O", "O", "O"]
+]
+
+position = input("Choose a location: ")
+
+letter = position[0].upper()
+
+if letter == 'A':
+    letter_index = 0
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -233,22 +287,20 @@ number_index = int(position[1]) - 1
 map[number_index][letter_index] = "X"
 ```
 
-```python {23-26}
+```python {21-24|*}
 map = [
     ["O", "O", "O"],
     ["O", "O", "O"],
     ["O", "O", "O"]
 ]
 
-print("Hiding your treasure! X marks the spot.")
 position = input("Choose a location: ")
 
-# Your code below
-letter = position[0].lower()
+letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -262,34 +314,6 @@ print(map[1])
 print(map[2])
 ```
 
-```python {*}
-map = [
-    ["O", "O", "O"],
-    ["O", "O", "O"],
-    ["O", "O", "O"]
-]
-
-print("Hiding your treasure! X marks the spot.")
-position = input("Choose a location: ")
-
-# Your code below
-letter = position[0].lower()
-
-if letter == 'a':
-    letter_index = 0
-elif letter == 'b':
-    letter_index = 1
-else:
-    letter_index = 2
-
-number_index = int(position[1]) - 1
-map[number_index][letter_index] = "X"
-
-print()
-print(map[0])
-print(map[1])
-print(map[2])
-```
 ````
 
 
@@ -306,7 +330,7 @@ Say the player types `B3`:
 ```python {*|1}
 position = input("Choose a location: ")
 
-letter = position[0].lower()
+letter = position[0].upper()
 
 if letter == 'a':
     letter_index = 0
@@ -584,126 +608,3 @@ Letters become **column** indexes, numbers become **row** indexes. That's why th
 </v-click>
 
 
----
-layout: quote
----
-
-# Improved version
-
-Same program, but now it prints the map as a proper grid.
-
-<div v-click>
-  <iframe
-    v-if="$clicks >= 1"
-    src="https://trinket.strivemath.org/embed/python3/e3bd238cbf95?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
-  ></iframe>
-</div>
-
-
----
-layout: quote
-zoom: 0.7
----
-
-# Improved solution
-
-````md magic-move {lines:true}
-```python {*|24-26}
-map = [
-    ["O", "O", "O"],
-    ["O", "O", "O"],
-    ["O", "O", "O"]
-]
-
-print("Hiding your treasure! X marks the spot.")
-position = input("Choose a location: ")
-
-# Your code below
-letter = position[0].lower()
-
-if letter == 'a':
-    letter_index = 0
-elif letter == 'b':
-    letter_index = 1
-else:
-    letter_index = 2
-
-number_index = int(position[1]) - 1
-map[number_index][letter_index] = "X"
-
-print()
-print(map[0])
-print(map[1])
-print(map[2])
-```
-
-```python {24-31}
-map = [
-    ["O", "O", "O"],
-    ["O", "O", "O"],
-    ["O", "O", "O"]
-]
-
-print("Hiding your treasure! X marks the spot.")
-position = input("Choose a location: ")
-
-# Your code below
-letter = position[0].lower()
-
-if letter == 'a':
-    letter_index = 0
-elif letter == 'b':
-    letter_index = 1
-else:
-    letter_index = 2
-
-number_index = int(position[1]) - 1
-map[number_index][letter_index] = "X"
-
-print()
-print("  | A | B | C |")
-print("---------------")
-for i in range(len(map)):
-    row = map[i]
-    print(f"{i+1} | ", end='')
-    for item in row:
-        print(f"{item} | ", end='')
-    print()
-```
-
-```python {*}
-map = [
-    ["O", "O", "O"],
-    ["O", "O", "O"],
-    ["O", "O", "O"]
-]
-
-print("Hiding your treasure! X marks the spot.")
-position = input("Choose a location: ")
-
-# Your code below
-letter = position[0].lower()
-
-if letter == 'a':
-    letter_index = 0
-elif letter == 'b':
-    letter_index = 1
-else:
-    letter_index = 2
-
-number_index = int(position[1]) - 1
-map[number_index][letter_index] = "X"
-
-print()
-print("  | A | B | C |")
-print("---------------")
-for i in range(len(map)):
-    row = map[i]
-    print(f"{i+1} | ", end='')
-    for item in row:
-        print(f"{item} | ", end='')
-    print()
-```
-
-````

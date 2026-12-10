@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # The random module
@@ -7,6 +8,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Why computers need help with randomness
@@ -32,6 +34,7 @@ To introduce randomness, Python uses a special **module** called `random`.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Importing the random module
@@ -49,6 +52,7 @@ A **module** is a separate Python file containing code you can use.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Generating random integers
@@ -61,8 +65,8 @@ Use `random.randint(a, b)` to generate a random whole number between `a` and `b`
 ```python
 import random
 
-random_integer = random.randint(1, 10)
-print(random_integer)  # Could be any number 1-10
+num = random.randint(1, 10)
+print(num)  # Could be any number 1-10
 ```
 
 </v-click>
@@ -76,6 +80,7 @@ Inclusive means both `a` and `b` can be picked.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Example: randint
@@ -86,36 +91,36 @@ Say Python happens to pick `7`:
 ```python {*|1|3}
 import random
 
-random_integer = random.randint(1, 10)
-print(random_integer)
+num = random.randint(1, 10)
+print(num)
 ```
 
-```python {3}
+```python {3|4}
 import random
 
-random_integer = 7
-print(random_integer)
+num = 7
+print(num)
 ```
 
 ```python {4}
 import random
 
-random_integer = 7
+num = 7
 print(7)
 ```
 
 ```python {4}
 import random
 
-random_integer = 7
-print(7)   # 7
+num = 7
+print(7)             # Output: 7
 ```
 
 ```python {*}
 import random
 
-random_integer = random.randint(1, 10)
-print(random_integer)
+num = random.randint(1, 10)
+print(num)           # Output: 7
 ```
 
 ````

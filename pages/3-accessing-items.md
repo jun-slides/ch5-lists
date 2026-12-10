@@ -6,85 +6,78 @@ layout: quote
 
 Each item has a position (**index**), starting from `0`:
 
-<table>
-  <thead>
-    <tr><th>index</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>item</td><td><code>"apple"</code></td><td><code>"banana"</code></td><td><code>"orange"</code></td><td><code>"grape"</code></td></tr>
-  </tbody>
-</table>
-
-
----
-layout: quote
----
-
-# Example: indexing
 
 ````md magic-move {lines:true}
-```python {*|3}
+```python {*|1-2|1-2,4}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
 print(fruits[0])
 print(fruits[1])
 print(fruits[2])
 ```
 
-```python {3}
+```python {1-2,4}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
 print("apple")
 print(fruits[1])
 print(fruits[2])
 ```
 
-```python {3|4}
+```python {1-2,4|1-2,5}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print("apple")   # apple
+print("apple")    # Output: apple
 print(fruits[1])
 print(fruits[2])
 ```
 
-```python {4}
+```python {1-2,5}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print("apple")   # apple
+print("apple")    # Output: apple
 print("banana")
 print(fruits[2])
 ```
 
-```python {4|5}
+```python {1-2,5|1-2,6}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print("apple")   # apple
-print("banana")   # banana
+print("apple")    # Output: apple
+print("banana")   # Output: banana
 print(fruits[2])
 ```
 
-```python {5}
+```python {1-2,6}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print("apple")   # apple
-print("banana")   # banana
+print("apple")    # Output: apple
+print("banana")   # Output: banana
 print("orange")
 ```
 
-```python {5}
+```python {1-2,6}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print("apple")   # apple
-print("banana")   # banana
-print("orange")   # orange
+print("apple")    # Output: apple
+print("banana")   # Output: banana
+print("orange")   # Output: orange
 ```
 
 ```python {*}
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
 
-print(fruits[0])
-print(fruits[1])
-print(fruits[2])
+print(fruits[0])    # Output: apple
+print(fruits[1])    # Output: banana
+print(fruits[2])    # Output: orange
 ```
 
 ````
@@ -107,34 +100,22 @@ layout: quote
 ---
 
 # Negative indexing (from the end)
-
-<table>
-  <thead>
-    <tr><th>index</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>item</td><td><code>"apple"</code></td><td><code>"banana"</code></td><td><code>"orange"</code></td><td><code>"grape"</code></td></tr>
-    <tr><td>negative</td><td>-4</td><td>-3</td><td>-2</td><td>-1</td></tr>
-  </tbody>
-</table>
+Python also supports negative index, starts from the `-1`
 
 ```python
 fruits = ["apple", "banana", "orange", "grape"]
+#            0         1        2         3
+#           -4        -3       -2        -1
+
 
 print(fruits[-1])  # grape (last item)
 print(fruits[-2])  # orange (second to last)
 ```
 
-<v-click>
-
-[TRY IT] Create a list of 5 colors and print the first, last, and middle item.
-
-</v-click>
-
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Modifying list items

@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Exercise: Roulette
@@ -17,22 +18,26 @@ Randomly picks someone from a group of people.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
 
 You are going to write a program that will select a random name from a list of names.
 
-<v-click>
+<v-clicks>
 
-The person selected will have to pay for everybody's food bill. 💸
+1. create a list to store names of people
+2. use randint to generate a random index
+3. use the index to grab a random name
+4. print the name
 
-</v-click>
+</v-clicks>
 
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Starting code
@@ -57,7 +62,7 @@ names = [
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Solution
@@ -149,6 +154,7 @@ print(f"{names[random_choice]} is paying the bill! 🎉")
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # How the random name is picked
@@ -257,21 +263,16 @@ layout: quote
 
 <v-click>
 
-A list with 5 items has the indexes `0, 1, 2, 3, 4`. The last index is always **length - 1**.
+A list with 5 items has the indices `0, 1, 2, 3, 4`. The last index is always **length - 1**.
 
 </v-click>
 
 <v-click>
 
-`random.randint(0, 5)` could give `5`, and `names[5]` would be an **IndexError**. We'll meet that error soon.
+`random.randint(0, 5)` could give `5`, and `names[5]` would be an **IndexError**.
 
 </v-click>
 
-<v-click>
-
-[TRY IT] Run it a few times. Who keeps getting picked?
-
-</v-click>
 
 <v-click>
 
