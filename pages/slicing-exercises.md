@@ -1,15 +1,14 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Exercises: List slicing
 
-Solutions appear on click.
-
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 1. First three colors
@@ -34,7 +33,7 @@ print(colors[:3])
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 2. Last two colors
@@ -60,7 +59,7 @@ print(colors[-2:])
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 3. Middle section
@@ -85,7 +84,7 @@ print(colors[1:5])
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 4. Every other color
@@ -110,7 +109,7 @@ print(colors[::2])
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 5. String slicing

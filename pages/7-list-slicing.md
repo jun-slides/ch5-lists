@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # List slicing
@@ -20,6 +21,7 @@ list[start:end]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Example: fruits[1:4]
@@ -63,9 +65,12 @@ print(fruits[1:4])
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Leaving out the start or the end
+
+You can simplify your slicing code by omitting the start or the end index
 
 <v-clicks>
 
@@ -78,7 +83,7 @@ layout: quote
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.3
 ---
 
 # Example: start and end left out
@@ -92,7 +97,7 @@ print(fruits[2:])
 print(fruits[:])
 ```
 
-```python {3}
+```python {3|4}
 fruits = ["apple", "banana", "cherry", "date", "elderberry"]
 
 print(["apple", "banana", "cherry"])
@@ -100,7 +105,7 @@ print(fruits[2:])
 print(fruits[:])
 ```
 
-```python {4}
+```python {4|5}
 fruits = ["apple", "banana", "cherry", "date", "elderberry"]
 
 print(["apple", "banana", "cherry"])
@@ -129,7 +134,7 @@ print(fruits[:])
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Using a step
@@ -180,6 +185,7 @@ print(numbers[1::2])
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Reversing a list with slicing
@@ -207,8 +213,4 @@ print(colors[::-1])
 
 ````
 
-<v-click>
 
-[TRY IT] Create a list of 6 items and try all the slicing patterns above.
-
-</v-click>

@@ -1,6 +1,5 @@
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # The IndexError

@@ -4,13 +4,11 @@ layout: quote
 
 # Project: Rock Paper Scissors
 
-Play Rock Paper Scissors against the computer!
-
 <div v-click>
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/5af2874f46d6?outputOnly=true&runOption=run&start=result"
-    class="w-full h-95 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-100 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 
@@ -86,17 +84,13 @@ scissors = '''
 
 ---
 layout: quote
-zoom: 0.85
 ---
 
-# Starting code: your turn
+
+# Starting code:
 
 ```python
 import random
-
-# (rock, paper and scissors ASCII art goes here, see the previous slide)
-
-game_images = [rock, paper, scissors]
 
 # Step 1: Get user choice (and validate it!)
 

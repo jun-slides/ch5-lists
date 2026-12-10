@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Check if an item exists
@@ -23,6 +24,7 @@ That's the job of the `in` operator.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # The in operator
@@ -46,14 +48,14 @@ if True:
 fruits = ["apple", "banana", "orange"]
 
 if True:
-    print("Yes, we have bananas!")   # Yes, we have bananas!
+    print("Yes, we have bananas!")    # Output: Yes, we have bananas!
 ```
 
 ```python {*}
 fruits = ["apple", "banana", "orange"]
 
 if "banana" in fruits:
-    print("Yes, we have bananas!")
+    print("Yes, we have bananas!")    # Output: Yes, we have bananas!
 ```
 
 ````
@@ -61,7 +63,7 @@ if "banana" in fruits:
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.1
 ---
 
 # not in
@@ -85,28 +87,23 @@ if True:
 friends = ['Alice', 'Bob', 'Charlie']
 
 if True:
-    print("Do you want to be Eric's friend?")   # Do you want to be Eric's friend?
+    print("Do you want to be Eric's friend?")    # Output: Do you want to be Eric's friend?
 ```
 
 ```python {*}
 friends = ['Alice', 'Bob', 'Charlie']
 
 if "Eric" not in friends:
-    print("Do you want to be Eric's friend?")
+    print("Do you want to be Eric's friend?")    # Output: Do you want to be Eric's friend?
 ```
 
 ````
 
-<v-click>
-
-[TRY IT] Create a list and check if certain items are in it.
-
-</v-click>
 
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.3
 ---
 
 # in works in strings too
@@ -128,6 +125,7 @@ With a list, `in` compares **whole items**: `'Muhammad'` is not the same item as
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Same check, easier to type

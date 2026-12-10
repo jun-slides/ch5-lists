@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Slicing works on strings too!
@@ -78,7 +79,6 @@ print(name[::-1])
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Lists and strings: more in common than you think
@@ -101,6 +101,7 @@ Both are **sequences** in Python, so many operations work on both:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Strings are *immutable*

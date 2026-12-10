@@ -1,6 +1,6 @@
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # Adding to the end with .append()
@@ -96,7 +96,7 @@ print(guests)
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Adding multiple items with .extend()
@@ -130,7 +130,7 @@ print(guests)
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # Removing items with .pop()
@@ -239,7 +239,7 @@ print(colors)
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Removing items with .remove()

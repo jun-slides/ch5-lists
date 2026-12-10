@@ -4,12 +4,10 @@ layout: quote
 
 # Exercises: Organizing a list
 
-Solutions appear on click.
-
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.1
 ---
 
 # 1. Sort and reverse
@@ -43,7 +41,7 @@ print(temperatures)
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 2. Vote counter
@@ -70,7 +68,6 @@ print(f"Yes: {yes_count}, No: {no_count}")
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # 3. The copy trap

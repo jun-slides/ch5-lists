@@ -2,9 +2,7 @@
 layout: quote
 ---
 
-# Simple exercises to practice in
-
-Solutions appear on click.
+# Simple in operator exercises
 
 
 ---

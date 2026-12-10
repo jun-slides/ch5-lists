@@ -39,6 +39,10 @@ src: ./pages/indexing-exercises.md
 ---
 
 ---
+src: ./pages/6-index-error.md
+---
+
+---
 src: ./pages/roulette.md
 ---
 
@@ -46,10 +50,3 @@ src: ./pages/roulette.md
 src: ./pages/treasure-map.md
 ---
 
----
-src: ./pages/4-adding-removing-items.md
----
-
----
-src: ./pages/adding-removing-exercises.md
----

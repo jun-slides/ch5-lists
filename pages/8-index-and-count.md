@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Handy list methods
@@ -38,12 +39,13 @@ print(colors.index("green"))
 
 ````
 
+<v-click>
 
----
-layout: quote
----
+You could write it yourself
 
-# You could write it yourself
+</v-click>
+
+<v-click>
 
 ```python
 colors = ["red", "green", "blue", "green"]
@@ -53,6 +55,9 @@ for i in range(len(colors)):
         print(i)
         break
 ```
+
+</v-click>
+
 
 <v-click>
 
@@ -102,12 +107,20 @@ print(votes.count("no"))
 
 ````
 
+<v-click>
 
----
-layout: quote
----
+[QUESTION] When might `.count()` be useful in a real app? (Think: votes, survey results, game scores...)
 
-# Again, you could write it yourself
+</v-click>
+
+<v-click>
+
+Again, you could write it yourself
+
+</v-click>
+
+<v-click>
+
 
 ```python
 votes = ["yes", "no", "yes", "yes", "no", "yes"]
@@ -119,8 +132,5 @@ for vote in votes:
 print(total)  # 4
 ```
 
-<v-click>
-
-[QUESTION] When might `.count()` be useful in a real app? (Think: votes, survey results, game scores...)
-
 </v-click>
+

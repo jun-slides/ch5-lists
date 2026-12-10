@@ -319,7 +319,6 @@ print(map[2])
 
 ---
 layout: quote
-zoom: 0.85
 ---
 
 # How the spot is found
@@ -332,9 +331,9 @@ position = input("Choose a location: ")
 
 letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -343,30 +342,14 @@ number_index = int(position[1]) - 1
 map[number_index][letter_index] = "X"
 ```
 
-```python {1}
+```python {1|3}
 position = 'B3'
 
-letter = position[0].lower()
+letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
-    letter_index = 1
-else:
-    letter_index = 2
-
-number_index = int(position[1]) - 1
-map[number_index][letter_index] = "X"
-```
-
-```python {3}
-position = 'B3'
-
-letter = 'B3'[0].lower()
-
-if letter == 'a':
-    letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -378,11 +361,11 @@ map[number_index][letter_index] = "X"
 ```python {3}
 position = 'B3'
 
-letter = 'B'.lower()
+letter = 'B3'[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -394,11 +377,27 @@ map[number_index][letter_index] = "X"
 ```python {3}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'.upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
+    letter_index = 1
+else:
+    letter_index = 2
+
+number_index = int(position[1]) - 1
+map[number_index][letter_index] = "X"
+```
+
+```python {3|5}
+position = 'B3'
+
+letter = 'B'
+
+if letter == 'A':
+    letter_index = 0
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -410,11 +409,11 @@ map[number_index][letter_index] = "X"
 ```python {5}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
-if 'b' == 'a':
+if 'B' == 'A':
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -423,14 +422,14 @@ number_index = int(position[1]) - 1
 map[number_index][letter_index] = "X"
 ```
 
-```python {5}
+```python {5|7}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
-elif letter == 'b':
+elif letter == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -442,11 +441,11 @@ map[number_index][letter_index] = "X"
 ```python {7}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
-elif 'b' == 'b':
+elif 'B' == 'B':
     letter_index = 1
 else:
     letter_index = 2
@@ -455,10 +454,10 @@ number_index = int(position[1]) - 1
 map[number_index][letter_index] = "X"
 ```
 
-```python {7}
+```python {7|8}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
@@ -474,12 +473,12 @@ map[number_index][letter_index] = "X"
 ```python {8|12}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -490,12 +489,12 @@ map[number_index][letter_index] = "X"
 ```python {12}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -506,12 +505,12 @@ map[number_index][letter_index] = "X"
 ```python {12}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -522,12 +521,12 @@ map[number_index][letter_index] = "X"
 ```python {12}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -538,12 +537,12 @@ map[number_index][letter_index] = "X"
 ```python {12|13}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -554,12 +553,12 @@ map[number_index][letter_index] = "X"
 ```python {13}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -570,12 +569,12 @@ map[2][1] = "X"
 ```python {13}
 position = 'B3'
 
-letter = 'b'
+letter = 'B'
 
 if False:
     letter_index = 0
 elif True:
-    letter_index = 1
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -586,12 +585,12 @@ map[2][1] = "X"   # row 3, column B
 ```python {*}
 position = input("Choose a location: ")
 
-letter = position[0].lower()
+letter = position[0].upper()
 
-if letter == 'a':
+if letter == 'A':
     letter_index = 0
-elif letter == 'b':
-    letter_index = 1
+elif letter == 'B':
+    letter_index = 1       # letter_index = 1
 else:
     letter_index = 2
 
@@ -606,5 +605,3 @@ map[number_index][letter_index] = "X"
 Letters become **column** indexes, numbers become **row** indexes. That's why the row comes first: `map[row][column]`.
 
 </v-click>
-
-

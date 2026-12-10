@@ -4,12 +4,10 @@ layout: quote
 
 # Exercises: adding and removing items
 
-Solutions appear on click.
-
 
 ---
 layout: quote
-zoom: 0.85
+zoom: 1.2
 ---
 
 # 1. Build a shopping list
@@ -42,7 +40,7 @@ print(shopping)  # ["milk", "bread", "eggs"]
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 1.2
 ---
 
 # 2. Party guest list
@@ -60,7 +58,7 @@ guests = ["Alice", "Bob", "Charlie"]
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.92
 ---
 
 # 2. Party guest list: solution
@@ -96,7 +94,7 @@ print(f"Total guests: {len(guests)}")
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # 3. Todo list manager
@@ -115,7 +113,7 @@ todos = ["Buy groceries", "Clean room", "Do homework"]
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # 3. Todo list manager: solution

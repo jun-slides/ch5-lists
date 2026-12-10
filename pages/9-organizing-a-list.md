@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # In-place modification: a key idea
@@ -15,7 +16,7 @@ layout: quote
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 1.2
 ---
 
 # Example: new value vs in-place
@@ -57,7 +58,7 @@ print(fruits)
 print(result)
 ```
 
-```python {4}
+```python {4|6}
 name = "hello"
 result = "HELLO"
 print(name)   # "hello" — original unchanged
@@ -128,6 +129,7 @@ print(result)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Sorting with .sort()
@@ -164,6 +166,7 @@ print(scores)
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Descending order
@@ -185,6 +188,7 @@ A **keyword argument** is when you pass a value by naming it explicitly (`revers
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Sorting strings
@@ -209,6 +213,7 @@ print(names)  # ["Charlie", "Bob", "Alice"]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Reversing with .reverse()
@@ -239,6 +244,7 @@ print(steps)
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # .reverse() vs [::-1]
@@ -254,7 +260,7 @@ layout: quote
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Copying a list: the trap
@@ -299,6 +305,7 @@ print(original)
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Why did original change?
@@ -320,7 +327,7 @@ There is only **one** list. Changing one changes the other.
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Copying a list: the right way
@@ -411,16 +418,3 @@ flowchart LR
 </v-click>
 
 
----
-layout: quote
----
-
-# Your turn
-
-[QUESTION] Can you think of a situation in a real program where accidentally modifying the original list could cause a bug?
-
-<v-click>
-
-[TRY IT] Create a list, assign it to a second variable *without* `.copy()`, modify the second one, and observe what happens to the first.
-
-</v-click>

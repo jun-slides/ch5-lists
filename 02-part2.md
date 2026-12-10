@@ -11,6 +11,16 @@ drawings:
 
 # Part 2
 
+
+---
+src: ./pages/4-adding-removing-items.md
+---
+
+---
+src: ./pages/adding-removing-exercises.md
+---
+
+
 ---
 src: ./pages/5-in-operator.md
 ---
@@ -19,9 +29,6 @@ src: ./pages/5-in-operator.md
 src: ./pages/in-operator-exercises.md
 ---
 
----
-src: ./pages/6-index-error.md
----
 
 ---
 src: ./pages/7-list-slicing.md

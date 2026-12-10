@@ -4,7 +4,7 @@ layout: quote
 
 # Exercise: Password Generator
 
-Generates a random 8-character password using letters, numbers, and symbols.
+Generate a random 8-character password using letters, numbers, and symbols.
 
 <div v-click>
   <iframe
@@ -59,7 +59,7 @@ layout: quote
 layout: quote
 ---
 
-# A new tool: random.choice()
+# A new function: random.choice()
 
 `random.choice()` gets a random item from a list:
 
@@ -103,7 +103,6 @@ Run it again and you might get `red` or `blue`.
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Starting code
